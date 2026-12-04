@@ -1,15 +1,3 @@
-
-output "vpc_id" {
-  description = "Created VPC ID"
-  value       = aws_vpc.lab_vpc.id
-}
-
-output "subnet_id" {
-  description = "Created Subnet ID"
-  value       = aws_subnet.lab_subnet.id
-}
-
-output "security_group_id" {
-  description = "Created Security Group ID"
-  value       = aws_security_group.lab_sg.id
-}
+output "vpc_id"    { value = aws_vpc.main.id }
+output "subnet_id" { value = aws_subnet.main.id }
+output "sg_id"     { value = aws_security_group.main.id }
